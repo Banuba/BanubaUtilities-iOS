@@ -36,8 +36,8 @@ let package = Package(
     ),
     .binaryTarget(
       name: "BanubaUtilities",
-      url: "https://nexus.banuba.net/repository/ios-frameworks/ios/frameworks/BanubaUtilities/1.55.1/BanubaUtilities-1.55.1.xcframework.zip",
-      checksum: "9e26184433505318d60cb31ed78f74c1bf384671bf8d9e7ccd1ce5f58ebfc4a6"
+      url: "https://nexus.banuba.net/repository/ios-frameworks/ios/frameworks/BanubaUtilities/1.55.2/BanubaUtilities-1.55.2.xcframework.zip",
+      checksum: "250950d27b937112f4782d5a1343ac87f54259f9384df63174e4cb253f32ee30"
     )
   ]
 )
