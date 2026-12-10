@@ -2,7 +2,7 @@
 
 import PackageDescription
 
-let designSystemVersionRange: Range<Version> = "1.0.4"..<"2.0.0"
+let designSystemVersionRange: Range<Version> = "1.0.5"..<"2.0.0"
 
 let package = Package(
   name: "BanubaUtilities",
@@ -36,8 +36,8 @@ let package = Package(
     ),
     .binaryTarget(
       name: "BanubaUtilities",
-      url: "https://nexus.banuba.net/repository/ios-frameworks/ios/frameworks/BanubaUtilities/1.55.2/BanubaUtilities-1.55.2.xcframework.zip",
-      checksum: "250950d27b937112f4782d5a1343ac87f54259f9384df63174e4cb253f32ee30"
+      url: "https://nexus.banuba.net/repository/ios-frameworks/ios/frameworks/BanubaUtilities/1.55.3/BanubaUtilities-1.55.3.xcframework.zip",
+      checksum: "ec59b75d6bb6e83c3e0289504a07da5b1c2cdb3ba896144f9aaddc8d9240cd9b"
     )
   ]
 )
